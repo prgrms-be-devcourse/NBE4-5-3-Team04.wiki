@@ -12,8 +12,7 @@
 
 ## 🚀 프로젝트 소개
 
-- **이름**: TravelPathy  
-- **목표**: 사용자 맞춤 여행 추천 플랫폼 구축  
+- **이름**: Pathy  
 - **백엔드 스택**: Spring Boot, JPA, MySQL, AWS EC2  
 - **프론트엔드**: React, NEXT JS  
 - **협업 툴**: GitHub, Notion, Figma
